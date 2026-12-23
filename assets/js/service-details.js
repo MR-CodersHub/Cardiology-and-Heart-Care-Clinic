@@ -115,7 +115,7 @@
       detailImage: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=85",
       detailImageAlt: "Cardiologist discussing a care plan with a patient",
       detailTag: "Private consultation rooms",
-      booking: "Clinical Cardiology Consultation",
+      booking: "General Cardiology Consultation",
       detailBookLabel: "Book a Consultation",
       price: { label: "Consultation package", amount: "$180", unit: "/ visit", meta: ["60-min cardiologist review", "Written care plan"] },
       trust: [
@@ -184,7 +184,7 @@
       detailImage: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=85",
       detailImageAlt: "Cardiac technician preparing diagnostic monitoring equipment",
       detailTag: "On-site diagnostics lab",
-      booking: "Diagnostic Testing",
+      booking: "ECG & Heart Rhythm Test",
       detailBookLabel: "Book a Test",
       price: { label: "Diagnostic package", amount: "$290", unit: "/ test", meta: ["Test & specialist report", "Results consultation"] },
       trust: [
@@ -253,7 +253,7 @@
       detailImage: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&q=85",
       detailImageAlt: "Doctor checking blood pressure during preventive heart screening",
       detailTag: "Preventive assessment suite",
-      booking: "Preventive Cardiology",
+      booking: "Preventive Heart Screening",
       detailBookLabel: "Book an Assessment",
       price: { label: "Preventive package", amount: "$240", unit: "/ assessment", meta: ["Risk assessment & bloods", "Personalised prevention plan"] },
       trust: [
@@ -444,6 +444,75 @@
         { q: "What should I monitor at home?", a: "Your team may ask you to track weight, blood pressure and symptoms. We will explain exactly what to record." },
         { q: "Can my medication be adjusted remotely?", a: "Some changes can be made after a phone or video review. Others need an in-person check." },
         { q: "What if my symptoms get worse?", a: "Contact the clinic directly. We will advise whether you need an earlier review or urgent care." }
+      ]
+    },
+
+    "stress-testing": {
+      metaTitle: "Cardiac Stress Testing | Cardia Heart & Vascular Clinic",
+      metaDescription: "Supervised exercise and pharmacological stress testing to evaluate heart performance and coronary blood flow.",
+      heroEyebrow: "Diagnostic service",
+      heroTitle: "Cardiac Stress Testing",
+      heroText: "Supervised exercise and pharmacological testing to understand how your heart responds under exertion.",
+      heroImage: "assets/img/service-stress.jpg",
+      detailEyebrow: "Diagnostic service",
+      detailTitle: "Stress Testing: measure heart performance in motion.",
+      detailLead: "Continuously monitored treadmill or pharmacological stress testing helps detect reduced coronary blood flow and establish safe exercise limits.",
+      detailImage: "assets/img/service-stress.jpg",
+      detailImageAlt: "Patient performing a supervised cardiac treadmill stress test",
+      detailTag: "Supervised stress lab",
+      booking: "Stress Test",
+      detailBookLabel: "Book a Stress Test",
+      price: { label: "Stress test package", amount: "$340", unit: "/ test", meta: ["Supervised ECG & BP monitoring", "Specialist report in 1–2 days"] },
+      trust: [
+        { icon: "i-clock", label: "60 minutes" },
+        { icon: "i-file", label: "Report in 1–2 days" },
+        { icon: "i-shield", label: "Clinician supervised" }
+      ],
+      about: {
+        eyebrow: "About the test",
+        title: "See how your heart responds to demand.",
+        lead: "A resting ECG captures your heart when calm. A stress test evaluates rhythm, blood pressure, and coronary blood supply as workload increases under full medical supervision.",
+        text: "Your supervising cardiologist tracks every beat on real-time 12-lead ECG and adjusts pace smoothly to your comfort level.",
+        cards: [
+          { icon: "i-pulse", title: "Exercise ECG", text: "Tracks electrical rhythm changes across staged treadmill intervals." },
+          { icon: "i-activity", title: "Blood pressure response", text: "Measures how your vascular pressure adapts during activity." },
+          { icon: "i-heart", title: "Stress echo option", text: "Combines ultrasound imaging before and after peak exertion." },
+          { icon: "i-shield", title: "Safe supervision", text: "Continuous monitoring with immediate cardiologist oversight." }
+        ]
+      },
+      process: {
+        eyebrow: "What to expect",
+        title: "Your stress test, step by step.",
+        sub: "Structured, paced to your fitness, and closely monitored throughout.",
+        steps: [
+          { icon: "i-steth", title: "Baseline check", text: "We review your medications, blood pressure, and resting 12-lead ECG." },
+          { icon: "i-activity", title: "Guided exertion", text: "Walk at gradually increasing pace or incline while monitored continuously." },
+          { icon: "i-clock", title: "Cool-down recovery", text: "Rhythm and blood pressure are tracked until returning safely to baseline." },
+          { icon: "i-file", title: "Specialist review", text: "Your cardiologist interprets the findings and updates your care plan." }
+        ],
+        ctaTitle: "Wear comfortable walking shoes.",
+        ctaText: "Eat a light meal at least two hours prior, avoid caffeine beforehand, and confirm medication guidance with our team.",
+        ctaLabel: "Book a Stress Test"
+      },
+      facility: {
+        eyebrow: "Our stress lab",
+        title: "Equipped for clarity and safety.",
+        lead: "Our dedicated stress laboratory features medical-grade treadmills, continuous 12-lead telemetry, and immediate physician oversight.",
+        image: "assets/img/service-stress.jpg",
+        imageAlt: "Supervised cardiac stress laboratory",
+        items: ["Continuous 12-lead telemetry", "Automated blood pressure monitoring", "Stress echocardiography capability", "Reports posted to your patient portal"],
+        link: "Explore our facilities"
+      },
+      specialists: {
+        title: "Supervised by cardiac specialists.",
+        text: "Every stress test is reviewed alongside your clinical history.",
+        doctors: [DOCTORS.marcus, DOCTORS.priya]
+      },
+      faqs: [
+        { q: "How should I prepare for a stress test?", a: "Wear comfortable athletic clothes and walking shoes. Have a light meal beforehand, avoid caffeine for 12 hours, and ask our team which medications to take." },
+        { q: "What if I cannot walk on a treadmill?", a: "We offer pharmacological stress testing using gentle medication instead of treadmill exercise." },
+        { q: "How long does the visit take?", a: "Allow around 60 minutes from preparation through cool-down recovery." },
+        { q: "When will results be ready?", a: "Preliminary observations are shared on the day, with full written reporting within 1 to 2 working days." }
       ]
     },
 

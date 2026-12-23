@@ -1,104 +1,186 @@
 /* ==========================================================================
-   Cardiology & Heart Care Clinic — Design Tokens
+   Cardia Heart & Vascular Clinic — Bespoke Atelier Cardiology Tokens
+   Palette: Arterial Burgundy, Obsidian Charcoal, Warm Alabaster & Brushed Bronze
+   (Zero generic hospital blue or scrub green)
    ========================================================================== */
 
-:root{
-  /* Brand palette */
-  --burgundy:#702F42;
-  --burgundy-600:#5E2637;
-  --burgundy-700:#4C1E2C;
-  --burgundy-100:#F3E6EA;
-  --teal:#348F91;
-  --teal-600:#2B7678;
-  --teal-700:#215D5F;
-  --teal-100:#E2F0F0;
-  --blush:#F1DDE0;
-  --ivory:#FAF9F6;
-  --mist:#DCE9EF;
-  --navy:#23364A;
-  --navy-600:#1C2C3D;
-  --navy-100:#E7ECF1;
+:root {
+  /* Core atelier palette */
+  --obsidian-950: #110C0F;
+  --obsidian: #1B1317;
+  --obsidian-700: #2A1E24;
+  --obsidian-600: #3B2B33;
+  --obsidian-100: #ECE5E0;
 
-  /* Neutral tokens (light) */
-  --bg:#FAF9F6;
-  --bg-alt:#FFFFFF;
-  --bg-soft:#F3F1EC;
-  --surface:#FFFFFF;
-  --surface-2:#F7F6F2;
-  --surface-3:#EFEDE7;
-  --text:#23364A;
-  --text-muted:#6C7684;
-  --text-faint:#98A1AD;
-  --border:rgba(35,54,74,.10);
-  --border-strong:rgba(35,54,74,.18);
-  --line:rgba(35,54,74,.08);
+  --crimson: #7E192E;
+  --crimson-600: #631122;
+  --crimson-700: #4A0B18;
+  --crimson-100: #F7EAEB;
 
-  /* Accent tokens */
-  --accent:#702F42;
-  --accent-soft:#F1DDE0;
-  --accent-contrast:#FFFFFF;
-  --link:#348F91;
+  --bronze: #9C6E44;
+  --bronze-600: #805734;
+  --bronze-700: #614024;
+  --bronze-100: #F5EDE4;
 
-  /* Shadows */
-  --shadow-xs:0 1px 2px rgba(35,54,74,.05);
-  --shadow-sm:0 4px 16px rgba(35,54,74,.06);
-  --shadow-md:0 14px 40px rgba(35,54,74,.09);
-  --shadow-lg:0 28px 70px rgba(35,54,74,.13);
-  --shadow-accent:0 18px 44px rgba(112,47,66,.22);
+  --red: #B8253A;
+  --red-600: #991D2F;
+  --red-700: #7A1424;
+  --red-100: #FBECEF;
+
+  /* Compatibility aliases (zero blue/green anywhere in cascade) */
+  --navy-950: var(--obsidian-950);
+  --navy: var(--obsidian);
+  --navy-700: var(--obsidian-700);
+  --navy-600: var(--obsidian-600);
+  --navy-100: var(--obsidian-100);
+
+  --blue: var(--crimson);
+  --blue-600: var(--crimson-600);
+  --blue-700: var(--crimson-700);
+  --blue-100: var(--crimson-100);
+
+  --cyan: var(--bronze);
+  --cyan-600: var(--bronze-600);
+  --cyan-700: var(--bronze-700);
+  --cyan-100: var(--bronze-100);
+
+  --burgundy: var(--crimson);
+  --burgundy-600: var(--crimson-600);
+  --burgundy-700: var(--crimson-700);
+  --burgundy-100: var(--crimson-100);
+
+  --teal: var(--bronze);
+  --teal-600: var(--bronze-600);
+  --teal-700: var(--bronze-700);
+  --teal-100: var(--bronze-100);
+
+  --blush: #F4ECE6;
+  --ivory: #FAF7F3;
+  --mist: #F1E9E2;
+
+  /* Neutral warm alabaster tokens (light) */
+  --bg: #FAF7F3;
+  --bg-alt: #FFFDFB;
+  --bg-soft: #F3ECE4;
+  --surface: #FFFDFB;
+  --surface-2: #F7F1EA;
+  --surface-3: #EAE1D6;
+  --text: #1B1317;
+  --text-muted: #584B51;
+  --text-faint: #75676D;
+  --border: rgba(27, 19, 23, 0.11);
+  --border-strong: rgba(27, 19, 23, 0.21);
+  --line: rgba(27, 19, 23, 0.08);
+
+  /* Semantic accents */
+  --accent: var(--crimson);
+  --accent-soft: var(--crimson-100);
+  --accent-contrast: #FFFDFB;
+  --link: var(--crimson);
+  --cardiac: var(--red);
+  --cardiac-soft: var(--red-100);
+
+  /* Button surface tokens (high contrast in both light & dark) */
+  --btn-primary-bg: #7E192E;
+  --btn-primary-hover: #631122;
+  --btn-navy-bg: #1B1317;
+  --btn-navy-hover: #2A1E24;
+  --btn-cyan-bg: #8C6038;
+  --btn-cyan-hover: #704B2A;
+  --btn-red-bg: #B8253A;
+  --btn-red-hover: #991D2F;
+
+  /* Warm gallery shadows */
+  --shadow-xs: 0 1px 3px rgba(27, 19, 23, 0.05);
+  --shadow-sm: 0 4px 18px rgba(27, 19, 23, 0.06);
+  --shadow-md: 0 14px 36px rgba(27, 19, 23, 0.09);
+  --shadow-lg: 0 26px 64px rgba(17, 12, 15, 0.15);
+  --shadow-accent: 0 14px 34px rgba(126, 25, 46, 0.24);
 
   /* Radii */
-  --r-xs:6px;
-  --r-sm:10px;
-  --r-md:16px;
-  --r-lg:24px;
-  --r-xl:36px;
-  --r-pill:999px;
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
 
   /* Spacing scale */
-  --s-1:.25rem; --s-2:.5rem; --s-3:.75rem; --s-4:1rem; --s-5:1.25rem;
-  --s-6:1.5rem; --s-7:2rem; --s-8:2.5rem; --s-9:3rem; --s-10:4rem;
-  --s-11:5rem; --s-12:6.5rem; --s-13:8rem;
+  --s-1: .25rem; --s-2: .5rem; --s-3: .75rem; --s-4: 1rem; --s-5: 1.25rem;
+  --s-6: 1.5rem; --s-7: 2rem; --s-8: 2.5rem; --s-9: 3rem; --s-10: 4rem;
+  --s-11: 5rem; --s-12: 6rem; --s-13: 7.5rem;
 
-  /* Type */
-  --font-display:"DM Serif Display",Georgia,serif;
-  --font-body:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  /* Editorial typography */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   /* Motion */
-  --ease:cubic-bezier(.22,1,.36,1);
-  --ease-soft:cubic-bezier(.4,0,.2,1);
-  --dur:.45s;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --ease-soft: cubic-bezier(.4, 0, .2, 1);
+  --dur: .42s;
 
   /* Layout */
-  --container:1200px;
-  --container-wide:1360px;
-  --header-h:84px;
-  --topbar-h:41px;
+  --container: 1200px;
+  --container-wide: 1340px;
+  --header-h: 82px;
+  --topbar-h: 40px;
 }
 
-/* Dark theme */
-[data-theme="dark"]{
-  --bg:#121C27;
-  --bg-alt:#172432;
-  --bg-soft:#1B2938;
-  --surface:#1A2837;
-  --surface-2:#1F2F40;
-  --surface-3:#26384A;
-  --text:#EDF1F5;
-  --text-muted:#A6B2C0;
-  --text-faint:#7E8C9C;
-  --border:rgba(255,255,255,.09);
-  --border-strong:rgba(255,255,255,.16);
-  --line:rgba(255,255,255,.06);
-  --accent:#D98BA0;
-  --accent-soft:rgba(217,139,160,.14);
-  --accent-contrast:#1A1116;
-  --link:#6FC3C4;
-  --shadow-sm:0 4px 16px rgba(0,0,0,.24);
-  --shadow-md:0 14px 40px rgba(0,0,0,.32);
-  --shadow-lg:0 28px 70px rgba(0,0,0,.42);
-  --shadow-accent:0 18px 44px rgba(217,139,160,.18);
-  --burgundy-100:rgba(112,47,66,.35);
-  --teal-100:rgba(52,143,145,.2);
-  --mist:rgba(220,233,239,.12);
-  --blush:rgba(241,221,224,.12);
+/* Smoked Espresso & Burgundy Dark Theme */
+[data-theme="dark"] {
+  --bg: #0F0B0D;
+  --bg-alt: #161013;
+  --bg-soft: #1D1519;
+  --surface: #1B1317;
+  --surface-2: #241A1F;
+  --surface-3: #312329;
+  --text: #F7F2EC;
+  --text-muted: #C2B4BA;
+  --text-faint: #96868E;
+  --border: rgba(247, 242, 236, 0.11);
+  --border-strong: rgba(247, 242, 236, 0.21);
+  --line: rgba(247, 242, 236, 0.08);
+
+  --accent: #E8889A;
+  --accent-soft: rgba(232, 136, 154, 0.15);
+  --accent-contrast: #110C0F;
+  --link: #E2BC8E;
+  --cardiac: #F28B99;
+  --cardiac-soft: rgba(242, 139, 153, 0.16);
+
+  --crimson: #E8889A;
+  --crimson-700: #F4AAB7;
+  --crimson-100: rgba(232, 136, 154, 0.15);
+  --bronze: #DFB98A;
+  --bronze-700: #EDD0AA;
+  --bronze-100: rgba(223, 185, 138, 0.15);
+  --red: #F28B99;
+  --red-100: rgba(242, 139, 153, 0.15);
+
+  --blue: #E8889A;
+  --blue-700: #F4AAB7;
+  --blue-100: rgba(232, 136, 154, 0.15);
+  --cyan: #DFB98A;
+  --cyan-700: #EDD0AA;
+  --cyan-100: rgba(223, 185, 138, 0.15);
+  --burgundy: #E8889A;
+  --burgundy-100: rgba(232, 136, 154, 0.15);
+  --teal: #DFB98A;
+  --teal-700: #EDD0AA;
+  --teal-100: rgba(223, 185, 138, 0.15);
+  --mist: rgba(223, 185, 138, 0.12);
+  --blush: rgba(43, 29, 36, 0.65);
+
+  --btn-primary-bg: #9E243C;
+  --btn-primary-hover: #B42E48;
+  --btn-navy-bg: #2D2026;
+  --btn-navy-hover: #3D2B34;
+  --btn-cyan-bg: #8C6038;
+  --btn-cyan-hover: #A17144;
+
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.34);
+  --shadow-md: 0 14px 40px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 28px 70px rgba(0, 0, 0, 0.54);
+  --shadow-accent: 0 16px 38px rgba(158, 36, 60, 0.36);
 }

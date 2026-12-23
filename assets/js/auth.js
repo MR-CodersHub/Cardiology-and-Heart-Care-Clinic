@@ -47,26 +47,14 @@
     });
   });
 
-  /* ---------------- Frontend-only secondary interactions ---------------- */
+  /* ---------------- Password recovery notice ---------------- */
   $$('[data-forgot-password]').forEach((link) => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
       window.showToast?.(
-        'Password recovery',
-        'Password reset is not connected to a backend in this frontend demo.',
-        'success'
-      );
-    });
-  });
-
-  $$('[data-legal-link]').forEach((link) => {
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      const label = link.getAttribute('data-legal-link') || 'Legal notice';
-      window.showToast?.(
-        label,
-        'Cardia Clinic uses sample frontend demo content. No personal data is collected or transmitted.',
-        'success'
+        'Password recovery unavailable',
+        'Password reset requires a connected portal server. Contact care@cardiaclinic.com for assistance.',
+        'info'
       );
     });
   });

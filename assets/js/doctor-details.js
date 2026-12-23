@@ -17,7 +17,7 @@
       stats: { years: "14", patients: "2.4k", rating: "4.9" },
       expertise: ["Preventive cardiology", "Lipid management", "Hypertension", "Women's heart health", "Lifestyle medicine"],
       contact: {
-        address: "Cardia Clinic, 1200 Park Avenue, New York",
+        address: "Cardia Clinic, 1200 Park Avenue, Suite 400, New York",
         phone: "+1 (800) 555-0192",
         email: "a.hart@cardiaclinic.com",
         hours: "Mon, Tue, Thu · 9:00–17:00"
@@ -83,7 +83,7 @@
       stats: { years: "18", patients: "3.1k", rating: "4.9" },
       expertise: ["Interventional cardiology", "Coronary angioplasty", "Stenting", "Structural heart procedures", "Complex PCI"],
       contact: {
-        address: "Cardia Clinic, 1200 Park Avenue, New York",
+        address: "Cardia Clinic, 1200 Park Avenue, Suite 400, New York",
         phone: "+1 (800) 555-0192",
         email: "m.chen@cardiaclinic.com",
         hours: "Mon, Tue, Wed · 8:00–16:00"
@@ -149,7 +149,7 @@
       stats: { years: "11", patients: "1.8k", rating: "4.8" },
       expertise: ["Echocardiography", "Cardiac CT", "Structural heart imaging", "Valve assessment", "Stress imaging"],
       contact: {
-        address: "Cardia Imaging, 88 Atlantic Avenue, Brooklyn",
+        address: "Brooklyn Imaging Centre, 88 Montague Street, Level 2, Brooklyn",
         phone: "+1 (800) 555-0192",
         email: "p.raman@cardiaclinic.com",
         hours: "Tue–Fri · 9:00–17:00"
@@ -215,7 +215,7 @@
       stats: { years: "9", patients: "1.2k", rating: "4.8" },
       expertise: ["Heart rhythm disorders", "Atrial fibrillation", "Palpitations", "Holter & rhythm monitoring", "Cardiac devices"],
       contact: {
-        address: "Cardia Rhythm Lab, 245 Madison Avenue, Manhattan",
+        address: "Midtown Consultations, 410 Madison Avenue, Floor 6, New York",
         phone: "+1 (800) 555-0192",
         email: "d.ortiz@cardiaclinic.com",
         hours: "Mon, Wed, Thu · 10:00–18:00"
@@ -281,7 +281,7 @@
       stats: { years: "22", patients: "4.6k", rating: "4.9" },
       expertise: ["Heart failure", "Medication optimisation", "Fluid management", "Remote monitoring", "Cardiac rehabilitation"],
       contact: {
-        address: "Cardia Heart Failure Clinic, 1200 Park Avenue, New York",
+        address: "Cardia Heart Failure Clinic, 1200 Park Avenue, Suite 400, New York",
         phone: "+1 (800) 555-0192",
         email: "j.reyes@cardiaclinic.com",
         hours: "Mon–Wed · 9:00–17:00"
@@ -413,7 +413,7 @@
       stats: { years: "16", patients: "2.8k", rating: "4.7" },
       expertise: ["Interventional cardiology", "Coronary angiography", "Stenting", "Peripheral vascular intervention", "Complex PCI"],
       contact: {
-        address: "Cardia Interventional Suite, 245 Madison Avenue, Manhattan",
+        address: "Midtown Consultations, 410 Madison Avenue, Floor 6, New York",
         phone: "+1 (800) 555-0192",
         email: "n.cole@cardiaclinic.com",
         hours: "Mon, Wed, Thu, Fri · 8:00–16:00"
@@ -479,7 +479,7 @@
       stats: { years: "10", patients: "1.5k", rating: "4.8" },
       expertise: ["Echocardiography", "Cardiac MRI", "Stress imaging", "Valve assessment", "Structural imaging"],
       contact: {
-        address: "Cardia Imaging, 88 Atlantic Avenue, Brooklyn",
+        address: "Brooklyn Imaging Centre, 88 Montague Street, Level 2, Brooklyn",
         phone: "+1 (800) 555-0192",
         email: "o.grant@cardiaclinic.com",
         hours: "Mon–Wed, Fri · 9:00–17:00"
